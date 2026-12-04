@@ -1,6 +1,7 @@
 import html from "./index.html";
 import notFoundHtml from "./404.html";
 import robots from "./robots.txt";
+import llms from "./llms.txt";
 import sitemap from "./sitemap.xml";
 import avatar from "./img/avatar.webp";
 import favicon from "./img/favicon.png";
@@ -14,6 +15,7 @@ const files = {
   "/apple-touch-icon.png": [appleTouchIcon, "image/jpeg"],
   "/og.jpg": [ogImage, "image/jpeg"],
   "/robots.txt": [robots, "text/plain; charset=utf-8"],
+  "/llms.txt": [llms, "text/plain; charset=utf-8"],
   "/sitemap.xml": [sitemap, "application/xml; charset=utf-8"],
 };
 
